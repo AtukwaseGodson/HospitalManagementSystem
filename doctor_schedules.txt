@@ -1,0 +1,25 @@
+DOCTOR SCHEDULES
+================
+
+Doctor ID: 25 - ayebare embrace
+----------------------------------------
+Date/Time: 1970-01-01 05:56
+Status: cancelled
+Patient: niwensiima shian (ID: 4)
+
+Date/Time: 1970-01-01 09:14
+Status: pending
+Patient: ataho ronie (ID: 3)
+
+
+Doctor ID: 12 - niwataho  saraphina
+----------------------------------------
+Date/Time: 1970-01-01 07:44
+Status: accomplished
+Patient: caleb ainebyoona (ID: 2)
+
+Date/Time: 1970-01-01 10:51
+Status: cancelled
+Patient: ataho ronie (ID: 3)
+
+

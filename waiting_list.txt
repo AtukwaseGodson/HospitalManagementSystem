@@ -1,0 +1,14 @@
+CURRENT WAITING LIST
+===================
+
+EMERGENCY QUEUE: 2 patients
+----------------------------------------
+1. ID: 5 - asimire joash
+2. ID: 6 - kahunde daphine
+
+
+REGULAR QUEUE: 3 patients
+----------------------------------------
+1. ID: 2 - caleb ainebyoona
+2. ID: 3 - ataho ronie
+3. ID: 4 - niwensiima shian
